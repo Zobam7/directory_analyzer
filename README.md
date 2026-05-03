@@ -23,7 +23,7 @@ Built with a two-phase hashing pipeline (partial → full SHA-256) and optional 
 **Requirements:** Python 3.10+
 
 ```bash
-git clone https://github.com/your-username/direcotry_analyzer.git
+git clone https://github.com/zobam7/direcotry_analyzer.git
 cd direcotry_analyzer
 pip install rich
 ```
